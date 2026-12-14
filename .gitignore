@@ -1,0 +1,1 @@
+*.iml\n.gradle/\n/local.properties\n/build/\n/app/build/\n*.jks\n*.keystore\nkey.properties\n

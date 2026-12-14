@@ -1,0 +1,1 @@
+# Sukun AI\n\nNative Kotlin Compose text-to-image app using the free Pollinations API. Create, save, share and browse generated images. In-app OTA via version.json + GitHub Releases.\n\nFree tier note: about one image every 45 seconds, small provider mark may appear.\n
